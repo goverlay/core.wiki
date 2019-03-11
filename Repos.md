@@ -1,4 +1,3 @@
-# Repos
 ## Core
 
 The core repo has the backend/core of the project. This consists of a web server and IRC client written in Go.
